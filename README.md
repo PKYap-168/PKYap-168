@@ -93,5 +93,5 @@ Modelled and analysed an FM communication system under various signal-to-noise r
 - Structured Warrants (Bursa Malaysia)
 
 ## Contact
-LinkedIn: https://www.linkedin.com/in/yap-peng-kun-22472932b/ 
+LinkedIn: [https://www.linkedin.com/in/yap-peng-kun-22472932b/](https://www.linkedin.com/in/yap-peng-kun-22472932b/) 
 Email: yappengkun@gmail.com
